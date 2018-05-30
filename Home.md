@@ -11,7 +11,9 @@ add README.md
 add index.js
 npm login
 npm publish
+
 ============================
+
 npm i trace-on-snow
 add test.js
 node test.js 
